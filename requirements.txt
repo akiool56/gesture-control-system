@@ -1,0 +1,6 @@
+mediapipe>=0.10.30
+opencv-python>=4.5
+numpy>=1.20
+PyQt5>=5.15
+pynput>=1.7
+Pillow>=9.0
