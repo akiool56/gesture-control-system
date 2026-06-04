@@ -1,18 +1,17 @@
-# Gesture Control System 🖐️
-
+# Gesture Control System 🖐�?
 A vision-based hand gesture recognition and control system that uses a regular webcam to recognize hand gestures in real-time and maps them to keyboard operations for touchless control.
 
 中文 | [English](README.md)
 
 ---
 
-## ✨ Features
+## �?Features
 
-- **Static gesture recognition**: Numbers 1–4, OK, 👍 thumbs up, ✊ fist, 🖐️ open palm
+- **Static gesture recognition**: Numbers 1�?, OK, 👍 thumbs up, �?fist, 🖐�?open palm
 - **Dynamic gesture recognition**: 👋 wave left/right (with hold display mechanism)
 - **Gesture-to-action mapping**: Recognized gestures automatically trigger keyboard actions (PPT navigation, volume control, etc.)
 - **Real-time visualization**: Camera feed + 21 hand landmarks + gesture label + action log
-- **Three performance modes**: High-accuracy / Balanced / Low-spec, runs smoothly on regular CPU laptops (≥ 25 FPS)
+- **Three performance modes**: High-accuracy / Balanced / Low-spec, runs smoothly on regular CPU laptops (�?25 FPS)
 - **Debounce mechanism**: Actions trigger only after the gesture is stable for 5 frames
 
 ---
@@ -25,8 +24,8 @@ A vision-based hand gesture recognition and control system that uses a regular w
 | ✌️ Number 2 (index + middle) | `→` Right | PPT next slide |
 | 👌 OK gesture | `Enter` | Confirm |
 | 👍 Thumbs up | `Volume +` | Volume up |
-| ✊ Fist | `Volume -` | Volume down |
-| 🖐️ Open palm | `Esc` | Exit |
+| �?Fist | `Volume -` | Volume down |
+| 🖐�?Open palm | `Esc` | Exit |
 | 👋 Wave left | `Volume -` | Volume down |
 | 👋 Wave right | `Volume +` | Volume up |
 
@@ -37,7 +36,7 @@ A vision-based hand gesture recognition and control system that uses a regular w
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/your-username/gesture-control-system.git
+git clone https://github.com/akiool56/gesture-control-system.git
 cd gesture-control-system
 pip install -r requirements.txt
 python main.py
@@ -45,16 +44,16 @@ python main.py
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠�?Tech Stack
 
 - **Python 3.10+**
-- **MediaPipe 0.10.30+** (Tasks API) — Hand landmark detection (21 3D keypoints)
-- **OpenCV** — Camera capture, image processing
-- **PyQt5** — GUI framework
-- **pynput** — Keyboard simulation
-- **NumPy** — Coordinate computation
+- **MediaPipe 0.10.30+** (Tasks API) �?Hand landmark detection (21 3D keypoints)
+- **OpenCV** �?Camera capture, image processing
+- **PyQt5** �?GUI framework
+- **pynput** �?Keyboard simulation
+- **NumPy** �?Coordinate computation
 
-> ⚠️ This project uses the **MediaPipe Tasks API**. The legacy `mp.solutions` API has been removed in MediaPipe ≥ 0.10.30.
+> ⚠️ This project uses the **MediaPipe Tasks API**. The legacy `mp.solutions` API has been removed in MediaPipe �?0.10.30.
 
 ---
 
@@ -66,9 +65,9 @@ gesture-control-system/
 ├── gui/main_window.py          # PyQt5 main window
 ├── detectors/hand_detector.py  # Hand landmark detector (MediaPipe Tasks API)
 ├── recognizer/
-│   ├── gesture_recognizer.py   # Static gesture recognition (geometric rules)
-│   └── wave_detector.py        # Dynamic wave detection (sliding window)
-├── optimizer/action_mapper.py  # Gesture → keyboard mapping
+�?  ├── gesture_recognizer.py   # Static gesture recognition (geometric rules)
+�?  └── wave_detector.py        # Dynamic wave detection (sliding window)
+├── optimizer/action_mapper.py  # Gesture �?keyboard mapping
 └── utils/performance.py        # Performance optimization config
 ```
 
@@ -80,7 +79,7 @@ gesture-control-system/
 |------|-------|-----------|--------|
 | 🎯 High Accuracy | 100% | Every frame | Powerful PC |
 | ⚖️ Balanced (default) | 65% | Every 2nd frame | Regular laptop |
-| ⚡ Low-spec | 45% | Every 2nd frame | Low-end / old laptop |
+| �?Low-spec | 45% | Every 2nd frame | Low-end / old laptop |
 
 ---
 
@@ -96,7 +95,7 @@ gesture-control-system/
 ## 🐛 Troubleshooting
 
 - **`No module named 'cv2'`**: Make sure you're using the correct Python environment
-- **`module 'mediapipe' has no attribute 'solutions'`**: You have MediaPipe ≥ 0.10.30. This project has been fully adapted to the Tasks API
+- **`module 'mediapipe' has no attribute 'solutions'`**: You have MediaPipe �?0.10.30. This project has been fully adapted to the Tasks API
 - **Camera not opening**: Check if another app is using it, or change `cv2.VideoCapture(0)` to `VideoCapture(1)`
 
 ---
@@ -109,6 +108,6 @@ gesture-control-system/
 
 ## 🙏 Acknowledgements
 
-- [Google MediaPipe](https://developers.google.com/mediapipe) — Hand landmark detection model
-- [PyQt5](https://www.riverbankcomputing.com/software/pyqt/) — GUI framework
-- [pynput](https://pynput.readthedocs.io/) — Keyboard simulation
+- [Google MediaPipe](https://developers.google.com/mediapipe) �?Hand landmark detection model
+- [PyQt5](https://www.riverbankcomputing.com/software/pyqt/) �?GUI framework
+- [pynput](https://pynput.readthedocs.io/) �?Keyboard simulation
